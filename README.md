@@ -1,19 +1,40 @@
 # Hi there, I'm Rodrigo Arenas 👋
 
-**Machine Learning Engineer • Open Source Maintainer • Data Scientist**
+**Machine Learning Engineer • Open Source Maintainer • Building AI Developer Tools**
 
-I build open-source tools for machine learning, optimization, and workforce analytics.
+I build open-source software and developer platforms for machine learning, data engineering, and AI.
 
-My work focuses on making advanced ML techniques more accessible through practical, well-documented, and production-ready software.
+My goal is to make complex data and ML workflows simpler through practical, production-ready tools with excellent developer experience.
 
-🌐 **Website:** https://www.rodrigo-arenas.com
+🌐 **Website:** https://www.rodrigo-arenas.com  
 ✍️ **Articles & Tutorials:** https://rodrigo-arenas.medium.com/
 
 ---
 
-## 🚀 Featured Open Source Projects
+# 🚀 Featured Projects
 
-### 🧬 sklearn-genetic-opt
+## ⚡ Ciaren
+
+Open-source visual workflows for Python, Data Engineering and Machine Learning.
+
+> Build data pipelines visually. Execute real Python.
+
+[![GitHub Stars](https://img.shields.io/github/stars/rodrigo-arenas/ciaren?style=flat-square)](https://github.com/rodrigo-arenas/ciaren)
+
+* Visual workflow editor
+* Native Python execution
+* Data engineering pipelines
+* Machine learning workflows
+* Plugin architecture
+* Open-core platform
+
+🌐 https://ciaren.com
+
+🔗 https://github.com/rodrigo-arenas/ciaren
+
+---
+
+## 🧬 sklearn-genetic-opt
 
 Evolutionary hyperparameter optimization and feature selection for scikit-learn.
 
@@ -22,17 +43,17 @@ Evolutionary hyperparameter optimization and feature selection for scikit-learn.
 [![PyPI Downloads](https://static.pepy.tech/badge/sklearn-genetic-opt/month)](https://pepy.tech/project/sklearn-genetic-opt)
 
 * Hyperparameter optimization using Genetic Algorithms
-* Feature selection with evolutionary search
+* Evolutionary feature selection
 * Native scikit-learn integration
-* Callbacks, logging, plotting, and experiment tracking
+* Experiment tracking and callbacks
 
 🔗 https://github.com/rodrigo-arenas/Sklearn-genetic-opt
 
 ---
 
-### 📊 pyworkforce
+## 📊 pyworkforce
 
-Workforce management, forecasting, scheduling, and optimization tools.
+Workforce management, forecasting, scheduling, and optimization.
 
 [![GitHub Stars](https://img.shields.io/github/stars/rodrigo-arenas/pyworkforce?style=flat-square)](https://github.com/rodrigo-arenas/pyworkforce)
 [![PyPI Version](https://img.shields.io/pypi/v/pyworkforce?style=flat-square)](https://pypi.org/project/pyworkforce/)
@@ -47,43 +68,47 @@ Workforce management, forecasting, scheduling, and optimization tools.
 
 ---
 
-## 🔬 Areas of Interest
+# 🔬 Current Focus
 
+* AI Developer Tools
 * Machine Learning
+* Data Engineering
+* Workflow Orchestration
 * Optimization Algorithms
-* Evolutionary Computing
 * MLOps
-* Statistics
-* Operations Research
-* Open Source Software
-* Physics and mathematics
+* Open Source
+
 ---
 
-## 🤝 Open Source & Research
+# 🤝 Open Source
 
 I'm always interested in collaborating on:
 
-* Open-source machine learning libraries
-* Optimization and operations research projects
-* Data science tooling and infrastructure
-* Applied AI and research initiatives
+* AI developer platforms
+* Machine learning infrastructure
+* Data engineering tools
+* Open-source Python projects
+* Applied AI research
 
-Feel free to reach out if you think we can build something useful together.
-
----
-
-## 🛠️ Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=flat-square\&logo=databricks\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
+Feel free to reach out if you'd like to build something useful together.
 
 ---
 
-## 📈 GitHub Analytics
+# 🛠️ Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=flat-square&logo=databricks&logoColor=white)
+
+---
+
+# 📈 GitHub Analytics
 
 <p align="center">
 <a href="https://github.com/rodrigo-arenas">
@@ -94,7 +119,7 @@ Feel free to reach out if you think we can build something useful together.
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
 <p align="center">
   <a href="https://www.rodrigo-arenas.com">
@@ -110,5 +135,4 @@ Feel free to reach out if you think we can build something useful together.
 
 ---
 
-> Building open-source software for machine learning, optimization, and workforce analytics.
-
+> Building open-source AI platforms and developer tools for data engineering and machine learning.
