@@ -11,6 +11,16 @@ My goal is to make complex data and ML workflows simpler through practical, prod
 
 ---
 
+# 🎓 Learn Python & AI with Iterixs
+
+Spanish-language videos on Python, programming, and artificial intelligence, with practical explanations and examples.
+
+[YouTube](https://www.youtube.com/@Iterixs) · [Instagram](https://www.instagram.com/iterixs/) · [TikTok](https://www.tiktok.com/@iterixs) · [X](https://x.com/iterixs)
+
+Start here: [How ChatGPT works: the key idea explained with Python](https://www.youtube.com/watch?v=sXz_lVoiQTw). Build a toy next-word predictor and learn how it differs from a real GPT model.
+
+---
+
 # 🚀 Featured Projects
 
 ## ⚡ Ciaren
